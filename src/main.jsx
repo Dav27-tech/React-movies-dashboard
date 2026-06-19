@@ -1,10 +1,10 @@
-import { StrictMode } from "react";
-import { ReactDOM } from "react-dom/client";
-import "bootstrap/dist/css/bootstrap.min.cs";
+import React from "react";
+import ReactDOM from "react-dom/client";
+import "bootstrap/dist/css/bootstrap.min.css";
 import App from "./App.jsx";
 
-ReactDOM.create(document.getElementById("root")).render(
-  <StrictMode>
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
     <App />
-  </StrictMode>,
+  </React.StrictMode>
 );
