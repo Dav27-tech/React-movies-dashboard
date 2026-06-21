@@ -1,6 +1,11 @@
+import { useNavigate } from "react-router-dom";
+
 export default function MovieCard({ movie }) {
+    const navigate = useNavigate();
+
+    const handleClick = () => {navigate(`/movie/${movie.show.id}`); };
     return (
-        <div className="movie-card">
+        <div className="movie-card" onClick={handleClick}>
             <img
                 src={movie.show.image?.medium}
                 alt={movie.show.name}
@@ -11,6 +16,7 @@ export default function MovieCard({ movie }) {
 
                 <p>
                     Rating:
+                    ⭐
                     {" "}
                     {movie.show.rating.average || "N/A"}
                 </p>
