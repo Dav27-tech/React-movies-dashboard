@@ -1,61 +1,98 @@
-# React Movies Dashboard
+# TaskFlow Pro - Team Project Management Dashboard
 
-A modern React.js single-page application that allows users to discover and explore TV shows using data from the TVMaze API. The project demonstrates core React concepts including component-based architecture, state management, API consumption, client-side routing, reusable components, and responsive UI design.
+A React.js Single Page Application (SPA) for managing projects, tasks, and team members, built as part of the Advanced Full-Stack Software Development program at PrimeTek Africa - Codecamp Academy.
+
+---
+
+## Project Description
+
+TaskFlow Pro is a professional project management dashboard that allows users to create and organize projects, manage tasks, assign team members, and track progress through an intuitive, responsive interface. Inspired by tools like Trello, Jira, Monday.com, and Asana, the application focuses on demonstrating mastery of core React.js concepts — including component architecture, state management, routing, and forms — entirely on the client side, with all data managed using React State.
+
+The dashboard gives users a clear overview of their workload at a glance, while the Projects, Tasks, and Team pages provide detailed views for day-to-day management of work.
+
+---
 
 ## Features
 
-* Search TV shows in real time
-* Browse shows in a responsive card carousel
-* View detailed information for each show
-* Dynamic routing with React Router
-* Loading and error state handling
-* Responsive and modern user interface
-* Reusable React components
-* API integration with Axios
+- **Dashboard Overview** — View total projects, total tasks, completed tasks, pending tasks, and team members through summary statistic cards that update automatically as data changes.
+- **Project Management** — Create, edit, and delete projects, each with a name, description, status, and due date.
+- **Project Details** — View individual project information, its associated tasks, and a calculated progress percentage.
+- **Task Management** — Create, edit, delete, and mark tasks as complete. Each task includes a title, description, priority, status, assigned member, and due date.
+- **Task Details** — View full task information and update its status or details from a dedicated page.
+- **Search** — Search tasks by title or description.
+- **Filtering** — Filter tasks by status and priority.
+- **Team Page** — View team members as cards, including name, role, email, and avatar.
+- **About Page** — Project description, team members, and technologies used.
+- **Responsive Design** — Fully usable on desktop, tablet, and mobile devices.
+- **Client-Side Routing** — Seamless navigation between pages without full page reloads.
 
-## Technologies
+---
 
-* React.js
-* React Router DOM
-* Axios
-* Bootstrap 5
-* CSS3
-* TVMaze API
+## Technologies Used
 
-## Learning Objectives
+- **React.js** — Functional components, JSX, and component composition
+- **React Router DOM** — `BrowserRouter`, `Routes`, `Route`, `Link`, `useNavigate`, `useParams`
+- **React Hooks** — `useState`, `useEffect`
+- **Bootstrap 5** — Responsive layout and base styling
+- **CSS Modules / Custom CSS** — Component-level and custom styling
+- **JavaScript (ES6+)**
+- **npm** — Package management
 
-This project is designed to help students practice:
+---
 
-* Functional Components
-* JSX
-* Props
-* State Management with `useState`
-* Side Effects with `useEffect`
-* Event Handling
-* Conditional Rendering
-* Rendering Lists with `.map()`
-* API Consumption
-* Dynamic Routing
-* Responsive Design
-* Component Reusability
+## Installation Instructions
 
-## Getting Started
+Follow these steps to run the project locally:
 
-```bash
-npm install
-npm run dev
-```
+1. **Create the project with Vite**
 
-Open your browser and navigate to:
+   ```bash
+   npm create vite@latest React-taskflow-project-management
+   ```
 
-```text
-http://localhost:5173
-```
+   When prompted, select:
+   - Framework: **React**
+   - Variant: **JavaScript**
 
-## API
+   Then move into the project folder:
 
-This project uses the public TVMaze API:
+   ```bash
+   cd taskflow-pro
+   ```
 
-https://api.tvmaze.com
+2. **Install dependencies**
 
-No API key is required.
+   ```bash
+   npm install
+   ```
+
+3. **Install additional packages**
+
+   ```bash
+   npm install react-router-dom bootstrap
+   ```
+
+4. **Start the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+5. **Open the application**
+
+   Visit `http://localhost:5173` in your browser.
+
+---
+
+## Team Members
+
+**Group 4**
+
+| David Amani       | Moses Otieno   | Delphin Muhindo |
+| ----------------- | -------------- | --------------- |
+| SearchBar.jsx     | MemberCard.jsx | -               |
+| Sidebar           | Model.jsx      | -               |
+| StatisticCard.jsx | Navbar.jsx     | -               |
+| TaskCard.jsx      | ProjecCard.jsx | -               |
+
+---
